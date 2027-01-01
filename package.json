@@ -41,7 +41,7 @@
     "@openfeature/web-sdk": "^1.10.0",
     "@quasar/extras": "^2.0.4",
     "@quasar/quasar-ui-qmarkdown": "^4.2.1",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "pinia-plugin-persistedstate": "^4.7.1",
     "quasar": "^2.36.0",
     "vue": "^3.5.48",
